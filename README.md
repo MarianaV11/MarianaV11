@@ -4,7 +4,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFFFFF&size=40&center=true&vCenter=true&width=1000&lines=BE+WELCOME+😁)](https://git.io/typing-svg)
 
 # Hello, I'm Mariana
-### Full Stack Developer with a degree in Computer Science from Unifor 🎓
+### Full Stack Developer with a degree in Computer Science
 I work on projects from start to finish: I understand the problem, build the solution and keep taking care of it once it's in production.
 
 Here you will see my personal projects and what I learned at college.
