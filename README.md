@@ -4,18 +4,25 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFFFFF&size=40&center=true&vCenter=true&width=1000&lines=BE+WELCOME+😁)](https://git.io/typing-svg)
 
 # Hello, I'm Mariana
-### I'm studying computer science at Unifor. I'm near the end of the course and still loving it. 🤭
-Here you will see my learning at college and my personal projects.
+### Full Stack Developer with a degree in Computer Science from Unifor 🎓
+I work on projects from start to finish: I understand the problem, build the solution and keep taking care of it once it's in production.
+
+Here you will see my personal projects and what I learned at college.
 
 ---
 
-At the moment I work as a <strong>Junior Integration Analyst</strong> at Profectum!
+At the moment I work as a <strong>Full Stack Developer</strong> at Profectum!
 
-* I integrate any systems using Python.
-* I build API's with Python, PostgreSQL, FastAPI and other technologies.
-* I build the Front End using React.TS and NEXT.TS.
+* I build web applications with Python, FastAPI, PostgreSQL, React, Next.js and TypeScript.
+* I create bots and automations that cut manual work and connect different systems.
+* I help build a platform that centralizes around 200 automations, with scheduling, webhooks, manual runs and monitoring.
+* I deploy and monitor applications on AWS EC2.
 
-<strong>Finally, I'm a new server enthusiast!!!!</strong>
+---
+
+## • Featured projects
+* **[Roomly](https://github.com/MarianaV11/Roomly)**: real-time chat with friends, groups, voice calls and screen sharing, built with FastAPI, Next.js, WebSocket and WebRTC. [Live demo](https://roomly-flax.vercel.app)
+* **[Expenses Control](https://github.com/MarianaV11/expenses_control)**: personal finance app with custom labels, monthly summaries and spending charts, built with FastAPI, Next.js, PostgreSQL and Docker.
 
 ---
 
@@ -39,6 +46,16 @@ At the moment I work as a <strong>Junior Integration Analyst</strong> at Profect
 [![Skill](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white
 )]()
 [![Skill](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+)]()
+[![Skill](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white
+)]()
+[![Skill](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
+)]()
+[![Skill](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white
+)]()
+[![Skill](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white
+)]()
+[![Skill](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white
 )]()
 
 
